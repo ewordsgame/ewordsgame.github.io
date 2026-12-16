@@ -1,4 +1,4 @@
-﻿# 英語單字大冒險 - 內建小型網頁伺服器 (Windows PowerShell, 不需安裝任何東西)
+﻿# 天睿學習秘境 英語單字大冒險 - 內建小型網頁伺服器 (Windows PowerShell, 不需安裝任何東西)
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 if (-not $root) { $root = Split-Path -Parent $MyInvocation.MyCommand.Path }
